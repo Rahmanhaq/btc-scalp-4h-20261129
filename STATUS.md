@@ -1,10 +1,10 @@
 # STATUS — btc-race-4h-20261129-1500
 
 Entry repo: https://github.com/Rahmanhaq/btc-scalp-4h-20261129
-Commit (final HEAD, to submit): f848e1ecdd11727446a0d03640ef7418695e5cc1
-Code commit: ddcf13560ff243477536c6cf4626b822d0d64d33 (bot code unchanged
-between the two; grade-local re-run on the final tree gives identical
-numbers, same action_log_sha256)
+Commit to submit: current HEAD of main (code commit
+ddcf13560ff243477536c6cf4626b822d0d64d33; only STATUS.md changed after it,
+so the graded bot code and grade-local numbers are identical for any
+later HEAD — see "Local verification" below)
 Competition: btc-race-4h-20261129-1500 — "BTC scalp race on 1-minute bars:
 race a trading bot live for 4 hours". $100, 50 paid places. Deadline submit:
 Mon 30 Nov 2026 22:00 WIB.
